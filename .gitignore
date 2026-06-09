@@ -1,0 +1,12 @@
+*.pyc
+__pycache__/
+*.py[cod]
+.env
+db.sqlite3
+media/receipts/*.png
+staticfiles/
+.venv/
+venv/
+*.egg-info/
+.idea/
+.vscode/
